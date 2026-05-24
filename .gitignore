@@ -1,0 +1,14 @@
+/NVIDIA_accelerated-DS-CUDF
+/NVIDIA_computer-vision
+/NVIDIA_courses.zip
+/NVIDIA_CUDA
+/NVIDIA_deep-learning
+/NVIDIA_enhancing-DS-outcomes
+/NVIDIA_*
+
+*.csv
+*.RData
+*.dat
+.obsidian
+
+zipIncome.txt
